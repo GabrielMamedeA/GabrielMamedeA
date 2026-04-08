@@ -1,55 +1,84 @@
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=GabrielMamedeA&show_icons=true&title_color=783c00&text_color=af552e&icon_color=783c00&bg_color=f8efd4&cache_seconds=2300" alt="GitHub Stats Gabriel Mamede" />
+<div align="center">
 
-### 👋 Hello! I'm Gabriel Mamede
+# Gabriel Mamede
 
-<img src="https://img.shields.io/static/v1?label=Overview&message=GabrielMamedeA&color=f8efd4&style=for-the-badge&logo=GitHub" alt="GitHub Overview Badge" />
+<p>Computer Science student @ PUC Minas &bull; Backend Developer</p>
 
-🎓 **Student at PUC Minas**  
-💻 **Backend Developer** passionate about performance, clean code, and building robust systems.  
-<!--
-🚀 Currently exploring low-level programming in **C**, backend development with **Spring Boot**, and real-world projects that push me outside my comfort zone.
--->
----
+<a href="https://www.linkedin.com/in/gabriel-mamede-a74062300/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:gabrielmamedealbino@hotmail.com">
+  <img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white"/>
+</a>
 
-### 🧰 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-### 📌 Featured Projects
-
-- 📁 [**Small Database in C**](https://github.com/GabrielMamedeA/small-database)  
-  CRUD system in C with file persistence and advanced search features.
-
-<!--
-
-- 🏦 [**Banking System - Spring Boot**](https://github.com/GabrielMamedeA/banking-system)  
-  Full-featured banking application with graphical UI and transaction logic.
-
-- 🤖 [**Neural Networks in C (WIP)**](https://github.com/GabrielMamedeA/neural-networks-c)  
-  Learning how neural nets work from the ground up. 
--->
+</div>
 
 ---
 
-### 🧠 Currently Learning
+## About
 
-- 📌 Advanced C memory management & algorithms  
-- 📌 Neural Networks & AI concepts  
-- 📌 Clean Architecture and REST APIs with Spring Boot and FASTapi
+I'm a Computer Science student at PUC Minas focused on backend development, systems design, and low-level programming. I care deeply about performance, clean architecture, and understanding how things actually work — no shortcuts.
 
----
-
-### 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-mamede-a74062300/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-informational)](mailto:gabrielmamedealbino@hotmail.com)
+My current focus is on building real projects, strengthening fundamentals, and improving 1% every day.
 
 ---
 
-> “Consistency beats intensity.” — código limpo e pequenas melhorias todos os dias.  
+## Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks & Tools**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Currently Learning**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Ecosystem-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![AI](https://img.shields.io/badge/Neural_Networks-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+---
+
+## Featured Projects
+
+### <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/> Small Database in C
+
+A CRUD system built in C with file-based persistence and support for advanced searches.  
+Focus: data structures, memory organization, and low-level systems programming.
+
+---
+
+## Areas of Growth
+
+- Memory management in C — stack, heap, pointers
+- Data structures & algorithms in practice
+- Backend development with Spring Boot
+- AI fundamentals and neural networks
+
+---
+
+## Philosophy
+
+```
+Discipline  >  motivation
+Clean code  >  fast code
+Consistency >  bursts of productivity
+```
+
+---
+
+<div align="center">
+<sub>Always building. Always learning.</sub>
+</div>
