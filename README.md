@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Gabriel%20Mamede&fontSize=42&fontColor=e6edf3&fontAlignY=35&desc=Backend%20%26%20Full-stack%20%E2%80%A2%20Dados%20financeiros%20%E2%80%A2%20MCP&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Gabriel%20Mamede&fontSize=42&fontColor=e6edf3&fontAlignY=35&desc=Full-stack%20%E2%80%A2%20Backend%20%E2%80%A2%20Dados%20financeiros%20%E2%80%A2%20MCP&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn"/>
 
 <div align="center">
 
